@@ -262,6 +262,16 @@
       "audio_bytes": 17608873,
       "duration": "00:12:14",
       "episode_type": "full"
+    },
+    {
+      "title": "1129｜阿尔卡拉斯回来了，意大利危险了",
+      "description": "昨天周六，戴维斯杯半决赛二：霍达尔6-2、7-5赢了诺里；阿尔卡拉斯6-2、6-1赢了费里，西班牙2-0进决赛，今晚决赛对意大利。阿尔卡拉斯十五连胜，第一次打戴维斯杯决赛。深聊阿尔卡拉斯的十五连胜、霍达尔对穆塞蒂的两连胜、意大利的四连冠为什么悬了：凭十五连胜、凭两战全胜、凭六连败。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-11-29T07:30:00+08:00",
+      "guid": "tennispodcast-1129",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1129.mp3",
+      "audio_bytes": 17847737,
+      "duration": "00:12:24",
+      "episode_type": "full"
     }
   ]
 }
