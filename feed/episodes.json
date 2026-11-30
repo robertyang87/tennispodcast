@@ -282,6 +282,16 @@
       "audio_bytes": 17825167,
       "duration": "00:12:23",
       "episode_type": "full"
+    },
+    {
+      "title": "1201｜决赛打完了，吵架开始了",
+      "description": "昨天周一，戴维斯杯决赛之后：阿尔卡拉斯赛后说，输掉决赛，真的很疼；又说决赛圈年年都在同一个地方，有点怪。伯蒂奇炮轰赛制，官方回应，2027年决赛圈还回博洛尼亚。深聊戴维斯杯赛制之争：凭有点怪、凭赢球的公式、凭四连冠。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-01T07:30:00+08:00",
+      "guid": "tennispodcast-1201",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1201.mp3",
+      "audio_bytes": 17695391,
+      "duration": "00:12:17",
+      "episode_type": "full"
     }
   ]
 }
