@@ -351,5 +351,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1202｜输了决赛，该怪谁？</title>
+      <description>昨天周二，戴维斯杯决赛之后：格拉诺勒斯赛后自责，阿尔卡拉斯回了一句，永远在你的船上；斯塔布斯爆料，阿尔卡拉斯根本不懂双打；球迷围攻他那句有点怪。深聊决胜双打之后，输了决赛到底该怪谁：凭在你的船上、凭他根本不懂、凭有点怪。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Tue, 01 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1202</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1202.mp3" length="17606365" type="audio/mpeg"/>
+      <itunes:duration>00:12:14</itunes:duration>
+      <itunes:summary>昨天周二，戴维斯杯决赛之后：格拉诺勒斯赛后自责，阿尔卡拉斯回了一句，永远在你的船上；斯塔布斯爆料，阿尔卡拉斯根本不懂双打；球迷围攻他那句有点怪。深聊决胜双打之后，输了决赛到底该怪谁：凭在你的船上、凭他根本不懂、凭有点怪。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
