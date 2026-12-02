@@ -302,6 +302,16 @@
       "audio_bytes": 17606365,
       "duration": "00:12:14",
       "episode_type": "full"
+    },
+    {
+      "title": "1203｜辛纳赶不上澳网，到底要歇多久？",
+      "description": "昨天周三，休赛期消息一条接一条：辛纳确定缺席明年澳网，恢复时间三个说法对撞；梅德韦德夫顶替他出战六王大满贯；ATP 年度奖项提名公布，球迷投票今晚截止。深聊辛纳到底要歇多久：凭三个月、凭四到六个月、凭九个月。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-03T07:30:00+08:00",
+      "guid": "tennispodcast-1203",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1203.mp3",
+      "audio_bytes": 17618904,
+      "duration": "00:12:14",
+      "episode_type": "full"
     }
   ]
 }
