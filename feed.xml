@@ -373,5 +373,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1204｜霍达尔的爸爸，凭什么落选？</title>
+      <description>昨天周四，休赛期教练新闻一条接一条：最佳教练提名落选风波，科雷蒂亚炮轰；瓦林卡为辛纳的新教练背书；谢尔顿请来费雷罗。深聊霍达尔的爸爸，凭什么不在最佳教练名单里。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Thu, 03 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1204</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1204.mp3" length="17728618" type="audio/mpeg"/>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:summary>昨天周四，休赛期教练新闻一条接一条：最佳教练提名落选风波，科雷蒂亚炮轰；瓦林卡为辛纳的新教练背书；谢尔顿请来费雷罗。深聊霍达尔的爸爸，凭什么不在最佳教练名单里。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
