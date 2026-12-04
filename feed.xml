@@ -384,5 +384,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1205｜辛纳的教练组，凭什么落选？</title>
+      <description>昨天周五，休赛期消息一条接一条：辛纳的教练组落选最佳教练提名，数字摆在那儿；辛纳晒出康复照，第一次和新教练诺曼同框；布勃利克为兹维列夫的年终第一辩护。深聊辛纳的教练组，凭什么落选。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Fri, 04 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1205</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1205.mp3" length="17192586" type="audio/mpeg"/>
+      <itunes:duration>00:11:56</itunes:duration>
+      <itunes:summary>昨天周五，休赛期消息一条接一条：辛纳的教练组落选最佳教练提名，数字摆在那儿；辛纳晒出康复照，第一次和新教练诺曼同框；布勃利克为兹维列夫的年终第一辩护。深聊辛纳的教练组，凭什么落选。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
