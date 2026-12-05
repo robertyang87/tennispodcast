@@ -395,5 +395,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1206｜德约还能拿第25个大满贯吗？</title>
+      <description>昨天周六，休赛期消息一条接一条：德约的老对手说，他再也拿不到大满贯了；教练换血潮又添新名字；新生代总决赛，外卡人选争议不小。深聊德约科维奇，还能拿第25个大满贯吗。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Sat, 05 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1206</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1206.mp3" length="17768742" type="audio/mpeg"/>
+      <itunes:duration>00:12:20</itunes:duration>
+      <itunes:summary>昨天周六，休赛期消息一条接一条：德约的老对手说，他再也拿不到大满贯了；教练换血潮又添新名字；新生代总决赛，外卡人选争议不小。深聊德约科维奇，还能拿第25个大满贯吗。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
