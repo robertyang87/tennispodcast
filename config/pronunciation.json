@@ -33,6 +33,13 @@
       "reading": "温网",
       "reason": "1124 期 QC S1_2：温布尔登被听成温波尔登（bu4->bo1）；仲裁孤立双模型听成布正确、句内双模型听成博，证实句内引擎误读；按一次入典改用通用简称温网，重合成＋复检 ASR 明确还原温网",
       "source_episode": "1124"
+    },
+    {
+      "display": "兰达卢塞",
+      "reading": "兰达卢赛",
+      "reason": "1206 三模型仲裁确认：reading 用「塞」时引擎在词尾位置读 se4（base/small/medium 三模型均听「兰达卢瑟」），而同段丰塞卡的塞读 sai4 正确；换字「赛」（sai4 唯一读音）后复检正确。显示保持兰达卢塞。",
+      "source_episode": "1206",
+      "verified": "1206 S1_3 重合成后 small＋medium 复检，「兰达卢赛」两模型均正确还原"
     }
   ],
   "pinyin_pins": [
