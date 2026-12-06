@@ -342,6 +342,16 @@
       "audio_bytes": 17768742,
       "duration": "00:12:20",
       "episode_type": "full"
+    },
+    {
+      "title": "1207｜17岁，他就想超过德约？",
+      "description": "昨天周日，休赛期消息一条接一条：辛纳拄拐现身了，德约又被人唱衰了，17岁的库阿梅放话要超过德约。深聊库阿梅，他真能超过德约科维奇吗。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-07T07:30:00+08:00",
+      "guid": "tennispodcast-1207",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1207.mp3",
+      "audio_bytes": 17549314,
+      "duration": "00:12:11",
+      "episode_type": "full"
     }
   ]
 }
