@@ -417,5 +417,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1208｜五万人面前，伊埃拉的主场时刻？</title>
+      <description>今天周二，伊埃拉要在马尼拉五万多人面前打主场。新生代总决赛抽签出炉，钱榜上高芙四连冠。深聊伊埃拉：五万人面前，她的主场时刻真的来了吗。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Mon, 07 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1208</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1208.mp3" length="17607619" type="audio/mpeg"/>
+      <itunes:duration>00:12:14</itunes:duration>
+      <itunes:summary>今天周二，伊埃拉要在马尼拉五万多人面前打主场。新生代总决赛抽签出炉，钱榜上高芙四连冠。深聊伊埃拉：五万人面前，她的主场时刻真的来了吗。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
