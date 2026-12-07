@@ -352,6 +352,16 @@
       "audio_bytes": 17549314,
       "duration": "00:12:11",
       "episode_type": "full"
+    },
+    {
+      "title": "1208｜五万人面前，伊埃拉的主场时刻？",
+      "description": "今天周二，伊埃拉要在马尼拉五万多人面前打主场。新生代总决赛抽签出炉，钱榜上高芙四连冠。深聊伊埃拉：五万人面前，她的主场时刻真的来了吗。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-08T07:30:00+08:00",
+      "guid": "tennispodcast-1208",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1208.mp3",
+      "audio_bytes": 17607619,
+      "duration": "00:12:14",
+      "episode_type": "full"
     }
   ]
 }
