@@ -362,6 +362,16 @@
       "audio_bytes": 17607619,
       "duration": "00:12:14",
       "episode_type": "full"
+    },
+    {
+      "title": "1209｜赢了球，没破纪录",
+      "description": "昨天周二，伊埃拉在马尼拉赢了球，但世界纪录没破。高芙爆了个大料：小威想跟她配双打。深聊伊埃拉：赢了球，没破纪录，她的主场时刻算来了吗。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-09T07:30:00+08:00",
+      "guid": "tennispodcast-1209",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1209.mp3",
+      "audio_bytes": 17968736,
+      "duration": "00:12:29",
+      "episode_type": "full"
     }
   ]
 }
