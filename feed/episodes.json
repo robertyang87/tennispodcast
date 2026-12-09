@@ -372,6 +372,16 @@
       "audio_bytes": 17968736,
       "duration": "00:12:29",
       "episode_type": "full"
+    },
+    {
+      "title": "1210｜救了八个赛点，却对着空看台",
+      "description": "昨天周三，新生代总决赛开打：十七岁的库阿梅救了八个赛点，赢了揭幕战；库姆施塔特四十八分钟打完，创赛事最快纪录。可看台上几乎没人。深聊新生代首日：救了八个赛点，却对着空看台，这算新生代的出场吗。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-10T07:30:00+08:00",
+      "guid": "tennispodcast-1210",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1210.mp3",
+      "audio_bytes": 17933000,
+      "duration": "00:12:27",
+      "episode_type": "full"
     }
   ]
 }
