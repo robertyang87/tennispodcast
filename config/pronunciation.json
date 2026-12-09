@@ -504,6 +504,12 @@
       "pinyin": "yi1 wan4 ni2 sai4 wei2 qi2",
       "source_episode": "1203",
       "reason": "1203 F0 仲裁：S1_3 伊万尼塞维奇处塞实测 F0 145->127Hz（-19%），同布塞；音译名塞通用 sai4"
+    },
+    {
+      "word": "左手将",
+      "pinyin": "zuo3 shou3 jiang4",
+      "source_episode": "1210",
+      "reason": "1210 双模型回听：S1_4「左手将」small 与 base 均听成 jiang1（疆/姜），TTS 把将误读为 jiang1；左手球员义的将应为 jiang4。本期改写为「左手球员」避开，入典以防后患"
     }
   ],
   "rewrite_rules": [
