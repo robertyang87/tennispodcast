@@ -450,5 +450,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1211｜昨天救八个赛点，今天只拿三局</title>
+      <description>昨天周四，新生代总决赛第二天：第一天救了八个赛点的库阿梅，第二天只拿下三局，还扭了脚踝。库姆施塔特六盘全胜，只丢六局，第一个进了四强。深聊新生代第二天：昨天救八个赛点，今天只拿三局，新生代到底差在哪。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Thu, 10 Dec 2026 21:52:33 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1211</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1211.mp3" length="18428909" type="audio/mpeg"/>
+      <itunes:duration>00:12:48</itunes:duration>
+      <itunes:summary>昨天周四，新生代总决赛第二天：第一天救了八个赛点的库阿梅，第二天只拿下三局，还扭了脚踝。库姆施塔特六盘全胜，只丢六局，第一个进了四强。深聊新生代第二天：昨天救八个赛点，今天只拿三局，新生代到底差在哪。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
