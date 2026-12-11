@@ -461,5 +461,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1212｜九盘全胜，只丢八局</title>
+      <description>昨天周五，新生代总决赛小组赛收官：库姆施塔特九盘全胜，只丢八局，成了九年史上第一位不丢一盘进四强的人。几个小时后，兰达卢塞也做到了。深聊小组赛收官：九盘全胜，只丢八局，半决赛还算数吗。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Fri, 11 Dec 2026 21:55:06 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1212</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1212.mp3" length="18687835" type="audio/mpeg"/>
+      <itunes:duration>00:12:59</itunes:duration>
+      <itunes:summary>昨天周五，新生代总决赛小组赛收官：库姆施塔特九盘全胜，只丢八局，成了九年史上第一位不丢一盘进四强的人。几个小时后，兰达卢塞也做到了。深聊小组赛收官：九盘全胜，只丢八局，半决赛还算数吗。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
