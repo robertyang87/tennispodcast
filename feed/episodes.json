@@ -402,6 +402,16 @@
       "audio_bytes": 18687835,
       "duration": "00:12:59",
       "episode_type": "full"
+    },
+    {
+      "title": "1213｜去年一场没赢，今年只差一场",
+      "description": "昨天周六，新生代总决赛半决赛打完：兰达卢塞去年三战全败，今年进了决赛，只差一场。布兰奇掀翻了九盘全胜、只丢八局的库姆施塔特，决赛要和兰达卢塞重赛。深聊半决赛这一夜：去年一场没赢，今年只差一场。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-13T05:55:50+08:00",
+      "guid": "tennispodcast-1213",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1213.mp3",
+      "audio_bytes": 17035224,
+      "duration": "00:11:50",
+      "episode_type": "full"
     }
   ]
 }
