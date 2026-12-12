@@ -472,5 +472,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1213｜去年一场没赢，今年只差一场</title>
+      <description>昨天周六，新生代总决赛半决赛打完：兰达卢塞去年三战全败，今年进了决赛，只差一场。布兰奇掀翻了九盘全胜、只丢八局的库姆施塔特，决赛要和兰达卢塞重赛。深聊半决赛这一夜：去年一场没赢，今年只差一场。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Sat, 12 Dec 2026 21:55:50 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1213</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1213.mp3" length="17035224" type="audio/mpeg"/>
+      <itunes:duration>00:11:50</itunes:duration>
+      <itunes:summary>昨天周六，新生代总决赛半决赛打完：兰达卢塞去年三战全败，今年进了决赛，只差一场。布兰奇掀翻了九盘全胜、只丢八局的库姆施塔特，决赛要和兰达卢塞重赛。深聊半决赛这一夜：去年一场没赢，今年只差一场。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
