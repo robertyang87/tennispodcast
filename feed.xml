@@ -483,5 +483,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1214｜去年三战全败，今年五战全胜</title>
+      <description>昨天周日，新生代总决赛落幕：兰达卢塞去年三战全败，今年五战全胜，拿了冠军。圣保罗表演赛，46岁的大威廉姆斯输给了16岁的巴西小将。深聊这一冠：去年三战全败，今年五战全胜。本节目由 AI 语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Sun, 13 Dec 2026 21:57:58 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1214</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1214.mp3" length="18687208" type="audio/mpeg"/>
+      <itunes:duration>00:12:59</itunes:duration>
+      <itunes:summary>昨天周日，新生代总决赛落幕：兰达卢塞去年三战全败，今年五战全胜，拿了冠军。圣保罗表演赛，46岁的大威廉姆斯输给了16岁的巴西小将。深聊这一冠：去年三战全败，今年五战全胜。本节目由 AI 语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
