@@ -412,6 +412,16 @@
       "audio_bytes": 17035224,
       "duration": "00:11:50",
       "episode_type": "full"
+    },
+    {
+      "title": "1214｜去年三战全败，今年五战全胜",
+      "description": "昨天周日，新生代总决赛落幕：兰达卢塞去年三战全败，今年五战全胜，拿了冠军。圣保罗表演赛，46岁的大威廉姆斯输给了16岁的巴西小将。深聊这一冠：去年三战全败，今年五战全胜。本节目由 AI 语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-14T05:57:58+08:00",
+      "guid": "tennispodcast-1214",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1214.mp3",
+      "audio_bytes": 18687208,
+      "duration": "00:12:59",
+      "episode_type": "full"
     }
   ]
 }
