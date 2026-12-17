@@ -527,5 +527,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1218｜十站选一站，球员选了北京？</title>
+      <description>昨天周四，中网第一次拿下WTA1000年度最佳赛事，香港公开赛连续第三年拿下250赛最佳。利摩日张帅打进八强，班加罗尔世界网球联赛开打，克耶高斯赢了混双。深聊这一票：十站选一站，球员为什么选了北京？本节目由AI语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Thu, 17 Dec 2026 21:58:37 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1218</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1218.mp3" length="19458969" type="audio/mpeg"/>
+      <itunes:duration>00:13:31</itunes:duration>
+      <itunes:summary>昨天周四，中网第一次拿下WTA1000年度最佳赛事，香港公开赛连续第三年拿下250赛最佳。利摩日张帅打进八强，班加罗尔世界网球联赛开打，克耶高斯赢了混双。深聊这一票：十站选一站，球员为什么选了北京？本节目由AI语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
