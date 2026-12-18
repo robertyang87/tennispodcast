@@ -538,5 +538,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>1219｜二十六个大满贯，今晚送一记反手？</title>
+      <description>昨天周五，上海大师赛时隔十三年再获ATP1000年度最佳赛事，张帅在利摩日打进四强，班加罗尔本西奇两连胜，克耶高斯没拿到澳网外卡。深聊今晚：二十六个大满贯，今晚送一记反手？瓦林卡告别夜，费德勒和穆雷都来了。本节目由AI语音播报，赛果与数据经人工核对。</description>
+      <pubDate>Fri, 18 Dec 2026 21:55:00 GMT</pubDate>
+      <guid isPermaLink="false">tennispodcast-1219</guid>
+      <enclosure url="https://robertyang87.github.io/tennispodcast/1219.mp3" length="18265905" type="audio/mpeg"/>
+      <itunes:duration>00:12:41</itunes:duration>
+      <itunes:summary>昨天周五，上海大师赛时隔十三年再获ATP1000年度最佳赛事，张帅在利摩日打进四强，班加罗尔本西奇两连胜，克耶高斯没拿到澳网外卡。深聊今晚：二十六个大满贯，今晚送一记反手？瓦林卡告别夜，费德勒和穆雷都来了。本节目由AI语音播报，赛果与数据经人工核对。</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
