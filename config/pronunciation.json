@@ -40,6 +40,12 @@
       "reason": "1206 三模型仲裁确认：reading 用「塞」时引擎在词尾位置读 se4（base/small/medium 三模型均听「兰达卢瑟」），而同段丰塞卡的塞读 sai4 正确；换字「赛」（sai4 唯一读音）后复检正确。显示保持兰达卢塞。",
       "source_episode": "1206",
       "verified": "1206 S1_3 重合成后 small＋medium 复检，「兰达卢赛」两模型均正确还原"
+    },
+    {
+      "display": "吴易昺",
+      "reading": "吴易丙",
+      "source_episode": "1223",
+      "note": "昺 bing3 生僻字，reading 换同音丙防 TTS 读错"
     }
   ],
   "pinyin_pins": [
