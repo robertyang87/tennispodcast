@@ -512,6 +512,16 @@
       "audio_bytes": 19726045,
       "duration": "00:13:42",
       "episode_type": "full"
+    },
+    {
+      "title": "1224｜圣诞节还要打球，赛程该不该减？",
+      "description": "昨天周三没有正式比赛，消息却不少：伊埃拉拿下年度最佳击球，两起禁药处罚合计十一年，皮尔斯宣布明年一月退役，萨巴伦卡再喊减少赛程，阿尔卡拉斯说出两大梦想。深聊一个问题：圣诞节还要打球，赛程该不该减？本节目由AI语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-24T05:56:00+08:00",
+      "guid": "tennispodcast-1224",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1224.mp3",
+      "audio_bytes": 19510378,
+      "duration": "00:13:33",
+      "episode_type": "full"
     }
   ]
 }
