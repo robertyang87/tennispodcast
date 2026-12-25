@@ -532,6 +532,16 @@
       "audio_bytes": 19355524,
       "duration": "00:13:26",
       "episode_type": "full"
+    },
+    {
+      "title": "1226｜两场半决赛，各七座大满贯",
+      "description": "圣诞节两地开打：仁川萨巴伦卡轻取大坂直美，斯瓦泰克两盘逆转保利尼；深圳王欣瑜、王曦雨双双赢球，亚洲队二比零领先；德雷珀退出澳网，连续缺席五项大满贯；二十四岁的登·奥登需要做心脏手术。深聊一个问题：今天两场半决赛，为什么各有七座大满贯？本节目由AI语音播报，赛果与数据经人工核对。",
+      "pub_date": "2026-12-26T05:52:11+08:00",
+      "guid": "tennispodcast-1226",
+      "audio_url": "https://robertyang87.github.io/tennispodcast/1226.mp3",
+      "audio_bytes": 18844569,
+      "duration": "00:13:05",
+      "episode_type": "full"
     }
   ]
 }
